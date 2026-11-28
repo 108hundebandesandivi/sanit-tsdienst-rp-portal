@@ -48,4 +48,17 @@ function report(){let d=data();document.getElementById('report').innerHTML='<p>D
 function resetWeek(){if(!confirm('Demo-Zeitkonto zurücksetzen?'))return;save({total:0,active:null,sessions:[]});report();refresh()}
 function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 </script>
+<!-- Supabase-Verbindung -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  const SUPABASE_URL = "DEINE_PROJECT_URL";
+  const SUPABASE_PUBLISHABLE_KEY = "DEIN_PUBLISHABLE_KEY";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+  );
+
+  console.log("Supabase-Verbindung vorbereitet");
+</script>
 </body></html>
