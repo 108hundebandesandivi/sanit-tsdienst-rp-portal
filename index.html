@@ -21,7 +21,15 @@ main{min-width:0}.welcome{padding:22px 24px;background:linear-gradient(120deg,#2
 <div id="app" class="layout" style="display:none">
 <aside class="side"><div class="navtitle">PORTAL</div><button class="navbtn active" onclick="showPage('dashboard',this)">▦ Dashboard</button><button class="navbtn" onclick="showPage('hours',this)">◷ Dienstzeiten</button><button class="navbtn" onclick="showPage('members',this)">♙ Mitglieder</button><button class="navbtn" onclick="showPage('news',this)">▤ Ankündigungen</button><button class="navbtn" id="leadnav" onclick="showPage('lead',this)" style="display:none">⚑ Führung</button><button class="navbtn" onclick="logoutDemo()">↪ Abmelden</button></aside>
 <main>
-<section id="dashboard" class="pages show"><div class="welcome"><h1 id="welcome">Willkommen im Portal</h1><p>Dein zentraler Überblick für das RP-Mitgliederportal.</p></div>
+<section id="dashboard" class="pages show"><div class="welcome">
+  <div style="position:relative;z-index:1">
+    <span class="badge">MITGLIEDERPORTAL · RP</span>
+    <h1 id="welcome" style="margin-top:14px">Willkommen im Portal</h1>
+    <p>Dein zentraler Überblick für das Sanitätsdienst-RP.</p>
+    <p style="margin-top:14px;font-size:12px;color:#c2d4e3">
+      Organisiert · Übersicht · Gemeinschaft
+    </p>
+  </div>
 <div class="cards"><div class="card"><div class="metric">Meine Wochenzeit</div><div class="number" id="weekmetric">00:00:00</div><div class="small">Demo-Zeitkonto</div></div><div class="card"><div class="metric">Dienststatus</div><div class="number" id="statmetric" style="font-size:20px;color:var(--green)">Nicht im Dienst</div><div class="small">Status wird lokal aktualisiert</div></div><div class="card"><div class="metric">Portal</div><div class="number" style="font-size:20px">Mitgliederbereich</div><div class="small">RP-Projekt · nicht offiziell</div></div></div>
 <div class="card section"><h2>Zeiterfassung</h2><div class="dutybox"><div><div class="status" id="dutyStatus">● Nicht im Dienst</div><div class="time" id="elapsed">00:00:00</div><div class="small">Laufende Sitzung / Wochenkonto</div></div><div><button class="btn blue" id="start" onclick="start()">Dienst starten</button><button class="btn stop" id="stop" onclick="stop()" disabled>Dienst beenden</button></div></div></div>
 <div class="card section"><h2>Aktuelle Meldungen</h2><div class="notice">Willkommen! Hier können später RP-Ankündigungen, Termine und Hinweise der Führung veröffentlicht werden.</div></div></section>
