@@ -34,6 +34,30 @@ main{min-width:0}.welcome{padding:22px 24px;background:linear-gradient(120deg,#2
 <div class="cards"><div class="card"><div class="metric">Meine Wochenzeit</div><div class="number" id="weekmetric">00:00:00</div><div class="small">Demo-Zeitkonto</div></div><div class="card"><div class="metric">Dienststatus</div><div class="number" id="statmetric" style="font-size:20px;color:var(--green)">Nicht im Dienst</div><div class="small">Status wird lokal aktualisiert</div></div><div class="card"><div class="metric">Portal</div><div class="number" style="font-size:20px">Mitgliederbereich</div><div class="small">RP-Projekt · nicht offiziell</div></div></div>
 <div class="card section"><h2>Zeiterfassung</h2><div class="dutybox"><div><div class="status" id="dutyStatus">● Nicht im Dienst</div><div class="time" id="elapsed">00:00:00</div><div class="small">Laufende Sitzung / Wochenkonto</div></div><div><button class="btn blue" id="start" onclick="start()">Dienst starten</button><button class="btn stop" id="stop" onclick="stop()" disabled>Dienst beenden</button></div></div></div>
 <div class="card section"><h2>Aktuelle Meldungen</h2><div class="notice">Willkommen! Hier können später RP-Ankündigungen, Termine und Hinweise der Führung veröffentlicht werden.</div></div></section>
+
+<div class="card section">
+  <h2>📅 Wochenplan</h2>
+  <p class="sub">Übersicht der geplanten Termine dieser Woche</p>
+  <div style="overflow-x:auto">
+    <table style="width:100%;border-collapse:collapse;text-align:left">
+      <thead>
+        <tr>
+          <th style="padding:10px">Tag</th>
+          <th style="padding:10px">Plan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:10px">Montag</td><td>—</td></tr>
+        <tr><td style="padding:10px">Dienstag</td><td>—</td></tr>
+        <tr><td style="padding:10px">Mittwoch</td><td>—</td></tr>
+        <tr><td style="padding:10px">Donnerstag</td><td>—</td></tr>
+        <tr><td style="padding:10px">Freitag</td><td>—</td></tr>
+        <tr><td style="padding:10px">Samstag</td><td>—</td></tr>
+        <tr><td style="padding:10px">Sonntag</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
 <section id="hours" class="pages"><div class="card"><h2>Dienstzeiten</h2><p class="sub">Dein persönliches Demo-Zeitkonto. Start und Stopp funktionieren in diesem Browser.</p><div class="time" id="hourslarge">00:00:00</div><button class="btn blue" onclick="start()">Dienst starten</button><button class="btn stop" onclick="stop()">Dienst beenden</button></div><div class="card section"><h2>Meine Sitzungen</h2><table class="table"><thead><tr><th>Datum</th><th>Dauer</th></tr></thead><tbody id="sessions"><tr><td colspan="2" class="sub">Noch keine Sitzungen</td></tr></tbody></table></div></section>
 <section id="members" class="pages"><div class="card"><h2>Mitgliederübersicht</h2><p class="sub">Demo zeigt nur den aktuell angemeldeten Namen. Keine echten Mitglieder-Daten.</p><table class="table"><thead><tr><th>RP-Name</th><th>Rolle</th><th>Status</th></tr></thead><tbody id="memberrow"></tbody></table></div></section>
 <section id="news" class="pages"><div class="card"><h2>Ankündigungen</h2><div class="notice">Noch keine Meldungen eingetragen. Dieser Bereich ist als Platzhalter vorgesehen.</div></div></section>
